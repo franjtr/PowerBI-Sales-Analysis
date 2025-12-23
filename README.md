@@ -20,17 +20,17 @@
 
 ![Sales Overview](images/sales_overview.png)
 
-## Dynamic Period Comparison
-
-* Features a flexible filtering system allowing users to compare Total Sales, Profit, or Units Sold across any custom time range (interacting with the secondary Date table).
-
-![Dynamic Period Comparison](images/dynamic_period_comparison.png)
-
 ## Product Profitability Analysis
 
 * Highlights top and bottom performers. Bar charts clearly identify the Top 5 and Bottom 5 products based on Sales Quantity and Profit margins.
 
 ![Product Profitability Analysis](images/product_profitability_analysis.png)
+
+## Dynamic Period Comparison
+
+* Features a flexible filtering system allowing users to compare Total Sales, Profit, or Units Sold across any custom time range (interacting with the secondary Date table).
+
+![Dynamic Period Comparison](images/dynamic_period_comparison.png)
 
 ## Table Visual
 
